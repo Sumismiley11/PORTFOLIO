@@ -197,16 +197,16 @@ ul {
 
 .hero-section .container {
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between; /* Changes from flex-start */
     align-items: center;
-    position: relative;
-    z-index: 2;
-    gap: 50px;
-    /* Space between content and potential image */
+    width: 100%; /* Ensure the container takes full width */
+    max-width: 1200px; /* Adjust based on your preferred design width */
+    margin: 0 auto; /* Centers the container on the screen */
 }
 
 .hero-content {
-    max-width: 650px;
+    flex:1;
+    max-width: 600px;
 }
 
 .hero-content .greeting {
@@ -246,7 +246,7 @@ ul {
     box-shadow: 0 0 30px rgba(160, 185, 226, 0.4);
     /* Glowing effect */
     flex-shrink: 0;
-    margin-left: 50px;
+    margin-left: 0;
     /* Space from text */
 }
 
@@ -510,4 +510,5 @@ footer {
     .skills-grid {
         grid-template-columns: 1fr;
     }
+
 }
